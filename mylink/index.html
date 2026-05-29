@@ -1,14 +1,113 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <title>강인성의 마이링크</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>강인성 · MyLink</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f4f1ea;
+    --ink:#1c1a17;
+    --muted:#8a847a;
+    --card:#ffffff;
+    --line:#e6e1d6;
+    --accent:#c2410c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    font-family:'Jost',sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:48px 20px;
+    background-image:radial-gradient(circle at 1px 1px, rgba(28,26,23,.05) 1px, transparent 0);
+    background-size:22px 22px;
+  }
+  .wrap{
+    width:100%;
+    max-width:420px;
+    text-align:center;
+    animation:rise .8s cubic-bezier(.2,.8,.2,1) both;
+  }
+  @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  .avatar{
+    width:88px;height:88px;border-radius:50%;
+    margin:0 auto 22px;
+    background:var(--ink);color:var(--bg);
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Fraunces',serif;font-size:34px;
+    letter-spacing:.5px;
+  }
+  h1{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    font-size:30px;
+    letter-spacing:-.5px;
+  }
+  .tagline{
+    color:var(--muted);
+    font-size:15px;
+    font-weight:300;
+    margin-top:8px;
+    margin-bottom:34px;
+  }
+  .links{display:flex;flex-direction:column;gap:14px}
+  a.link{
+    display:flex;align-items:center;gap:14px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:16px 20px;
+    text-decoration:none;
+    color:var(--ink);
+    font-size:16px;font-weight:500;
+    transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  }
+  a.link:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 24px rgba(28,26,23,.08);
+    border-color:var(--accent);
+  }
+  a.link .ico{
+    width:22px;height:22px;flex-shrink:0;color:var(--accent);
+  }
+  a.link .label{flex:1;text-align:left}
+  a.link .arrow{color:var(--muted);font-size:18px}
+  footer{
+    margin-top:38px;
+    font-size:13px;
+    color:var(--muted);
+    font-weight:300;
+  }
+</style>
 </head>
 <body>
-  <h1>강인성의 링크 모음</h1>
-  <ul>
-    <li><a href="https://github.com/kpersonality">GitHub</a></li>
-    <li><a href="https://instagram.com/k_personality1">Instagram</a></li>
-  </ul>
+  <main class="wrap">
+    <div class="avatar">K</div>
+    <h1>강인성</h1>
+    <p class="tagline">한양대학교 의예과 26학번 강인성입니다.</p>
+
+    <nav class="links">
+      <a class="link" href="https://instagram.com/k_personality1" target="_blank" rel="noopener">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>
+        <span class="label">Instagram</span>
+        <span class="arrow">&rarr;</span>
+      </a>
+
+      <a class="link" href="mailto:inseongmango@gmail.com">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7 10-7"/></svg>
+        <span class="label">Email</span>
+        <span class="arrow">&rarr;</span>
+      </a>
+    </nav>
+
+    <footer>&copy; 2026 강인성</footer>
+  </main>
 </body>
 </html>
